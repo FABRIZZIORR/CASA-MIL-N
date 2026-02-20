@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Casa Milan | Lujo en Guatemala</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header">
+    <h1>Casa Milan</h1>
+    <div class="carrito" onclick="abrirCarrito()">
+        🛒 <span id="contador">0</span>
+    </div>
+</header>
+
+<section class="hero">
+    <h2>Moda de Lujo Internacional</h2>
+    <p>Importación exclusiva para Guatemala</p>
+</section>
+
+<section class="productos">
+
+    <!-- PRADA -->
+    <div class="producto">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/7/7b/Prada_bag.jpg">
+        <h3>Prada Leather Bag</h3>
+        <p>Q18,500</p>
+        <button onclick="agregarAlCarrito('Prada Leather Bag',18500)">Agregar</button>
+    </div>
+
+    <!-- GUCCI -->
+    <div class="producto">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Gucci_Marmont_bag.jpg">
+        <h3>Gucci Marmont</h3>
+        <p>Q22,000</p>
+        <button onclick="agregarAlCarrito('Gucci Marmont',22000)">Agregar</button>
+    </div>
+
+    <!-- LOUIS VUITTON -->
+    <div class="producto">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/4/4d/Louis_Vuitton_Neverfull.jpg">
+        <h3>LV Neverfull MM</h3>
+        <p>Q19,800</p>
+        <button onclick="agregarAlCarrito('LV Neverfull MM',19800)">Agregar</button>
+    </div>
+
+    <!-- DIOR -->
+    <div class="producto">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Dior_Lady_Dior_bag.jpg">
+        <h3>Dior Lady Bag</h3>
+        <p>Q25,000</p>
+        <button onclick="agregarAlCarrito('Dior Lady Bag',25000)">Agregar</button>
+    </div>
+
+    <!-- BALENCIAGA -->
+    <div class="producto">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/8a/Balenciaga_bag.jpg">
+        <h3>Balenciaga Classic</h3>
+        <p>Q17,900</p>
+        <button onclick="agregarAlCarrito('Balenciaga Classic',17900)">Agregar</button>
+    </div>
+
+    <!-- VERSACE -->
+    <div class="producto">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Versace_bag.jpg">
+        <h3>Versace Medusa Bag</h3>
+        <p>Q21,300</p>
+        <button onclick="agregarAlCarrito('Versace Medusa Bag',21300)">Agregar</button>
+    </div>
+
+</section>
+
+<div id="carritoModal" class="modal">
+    <div class="modal-content">
+        <h2>Carrito</h2>
+        <ul id="listaCarrito"></ul>
+        <p id="total"></p>
+        <button onclick="cerrarCarrito()">Cerrar</button>
+    </div>
+</div>
+<section class="equipo">
+    <h2>Nuestro Equipo</h2>
+    <div class="miembros">
+        <div class="miembro">
+            <h3>Fabrizzio Ramos</h3>
+            <p>Fundador & Director Ejecutivo</p>
+        </div>
+        <div class="miembro">
+            <h3>David Corazo</h3>
+            <p>Director Comercial</p>
+        </div>
+        <div class="miembro">
+            <h3>Gregory Sanchez</h3>
+            <p>Director de Marketing</p>
+        </div>
+    </div>
+</section>
+<footer class="footer">
+    <p>© 2026 Casa Milan - Guatemala</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
